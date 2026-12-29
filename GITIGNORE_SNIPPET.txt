@@ -1,0 +1,2 @@
+# Referências originais de terceiros — manter fora do Git e do deploy
+/private-assets/petikee-originals/

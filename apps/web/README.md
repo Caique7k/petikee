@@ -34,3 +34,9 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+## Dados da demonstração Petikee
+
+Os dados comerciais estão centralizados em `src/lib/petikee-config.ts`. WhatsApp, Instagram e endereço foram confirmados pelo proprietário durante a revisão de 29/12/2026. O bloco “Sobre” resume uma publicação de 15/10/2024 reproduzida [nesta página de referência](https://www.voofla.com/BR/Gua%C3%ADra/165782199952636/Petikee-Pet-Shop); ela relata a abertura em 09/12/2023 e o desejo de oferecer qualidade e atendimento diferente ao público de Guaíra. Horários e entrega não estão publicados.
+
+A logo local foi copiada sem alterações de `../../assets/generated/logo petikee.jpg` para `public/images/petikee/brand/petikee-logo.jpg`. O arquivo fornecido é JPG com fundo roxo opaco.

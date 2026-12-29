@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "@iconify/react": "^6.0.5",
+    "@phosphor-icons/react": "^2.1.10",
+    "@tabler/icons-react": "^3.64.0",
+    "lucide-react": "^1.96.0"
+  }
+}
